@@ -1,0 +1,43 @@
+/*
+ * Custom-drawn Aero-blue gradient wallpaper — an original composition, not
+ * the real Windows 7 "Harmony" wallpaper file (rules.md §5).
+ */
+.desktop {
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(circle at 30% 20%, #6fb1e8 0%, transparent 55%),
+    radial-gradient(circle at 75% 70%, #3f7fc9 0%, transparent 60%),
+    linear-gradient(160deg, #1b4a86 0%, #2f6fb0 45%, #6fa8d8 100%);
+  overflow: hidden;
+  user-select: none;
+}
+
+.icon {
+  position: absolute;
+  top: 0;
+  left: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  padding: 8px 4px;
+  border: 1px solid transparent;
+  border-radius: 3px;
+  cursor: default;
+}
+
+.iconSelected {
+  background: rgba(120, 170, 230, 0.35);
+  border-color: rgba(255, 255, 255, 0.5);
+}
+
+.iconLabel {
+  color: #fff;
+  font-size: 12px;
+  text-align: center;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.85);
+  line-height: 1.2;
+  max-width: 88px;
+  overflow-wrap: break-word;
+}

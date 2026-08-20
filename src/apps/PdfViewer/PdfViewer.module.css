@@ -1,0 +1,56 @@
+.viewer {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 8px 12px;
+  background: linear-gradient(180deg, #f4f8fb 0%, #e2eaf1 100%);
+  border-bottom: 1px solid #c7d2dc;
+  flex-shrink: 0;
+}
+
+.fileName {
+  font-size: 13px;
+  color: #1a1a1a;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.downloadButton {
+  flex-shrink: 0;
+  padding: 6px 14px;
+  background: linear-gradient(180deg, #5fa0e0 0%, #2c6ac9 100%);
+  border: 1px solid #1c4f96;
+  border-radius: 3px;
+  color: #fff;
+  font-size: 12px;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.downloadButton:hover {
+  filter: brightness(1.1);
+}
+
+.frame {
+  flex: 1;
+  border: none;
+  background: #6b7580;
+}
+
+.empty {
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #6b7580;
+  font-size: 13px;
+}

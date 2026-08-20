@@ -1,0 +1,47 @@
+.menu {
+  position: fixed;
+  z-index: 5000;
+  min-width: 180px;
+  background: #f0f4f8;
+  border: 1px solid #8fa5bd;
+  border-radius: 4px;
+  box-shadow: 2px 3px 10px rgba(0, 0, 0, 0.35);
+  padding: 3px;
+  font-size: 13px;
+}
+
+.item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  width: 100%;
+  padding: 6px 12px;
+  background: none;
+  border: none;
+  border-radius: 2px;
+  text-align: left;
+  color: #1a1a1a;
+  cursor: pointer;
+}
+
+.item:hover:not(:disabled) {
+  background: #cfe4fb;
+}
+
+.item:disabled {
+  color: #97a1aa;
+  cursor: default;
+}
+
+.stubTag {
+  font-size: 10px;
+  color: #7d8790;
+  font-style: italic;
+}
+
+.separator {
+  height: 1px;
+  margin: 4px 6px;
+  background: #c7d2dc;
+}

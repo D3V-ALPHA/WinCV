@@ -1,0 +1,114 @@
+.snake {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  background: #0d1b12;
+}
+
+.hud {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 8px 12px;
+  background: linear-gradient(180deg, #1c3d24 0%, #122b19 100%);
+  color: #dfe8f4;
+  font-size: 13px;
+  flex-shrink: 0;
+}
+
+.hud button {
+  padding: 4px 12px;
+  border: 1px solid #3f8f2f;
+  border-radius: 3px;
+  background: #274b2b;
+  color: #fff;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.hud button:hover {
+  background: #345f39;
+}
+
+.canvasWrap {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.canvas {
+  display: block;
+}
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  background: rgba(0, 0, 0, 0.65);
+  color: #fff;
+}
+
+.overlayTitle {
+  margin: 0;
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.overlaySub {
+  margin: 0;
+  color: #c7d2dc;
+  font-size: 13px;
+}
+
+.overlay button {
+  margin-top: 6px;
+  padding: 6px 18px;
+  border: 1px solid #3f8f2f;
+  border-radius: 3px;
+  background: #274b2b;
+  color: #fff;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.overlay button:hover {
+  background: #345f39;
+}
+
+.dpad {
+  position: relative;
+  flex-shrink: 0;
+  height: 132px;
+  margin: 8px auto 16px;
+  width: 132px;
+}
+
+.dpad button {
+  position: absolute;
+  width: 44px;
+  height: 44px;
+  border: 1px solid #3f8f2f;
+  border-radius: 6px;
+  background: #1c3d24;
+  color: #8fe07a;
+  font-size: 16px;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.dpad button:active {
+  background: #345f39;
+}
+
+.dpadUp { top: 0; left: 44px; }
+.dpadLeft { top: 44px; left: 0; }
+.dpadRight { top: 44px; left: 88px; }
+.dpadDown { top: 88px; left: 44px; }

@@ -1,0 +1,10 @@
+.desktopShell {
+  position: absolute;
+  inset: 0;
+}
+
+.dismissOverlay {
+  position: fixed;
+  inset: 0;
+  z-index: 4400;
+}
