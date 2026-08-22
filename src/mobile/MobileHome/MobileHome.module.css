@@ -3,10 +3,15 @@
   inset: 0;
   display: flex;
   flex-direction: column;
-  background:
-    radial-gradient(circle at 30% 20%, #6fb1e8 0%, transparent 55%),
-    radial-gradient(circle at 75% 70%, #3f7fc9 0%, transparent 60%),
-    linear-gradient(160deg, #1b4a86 0%, #2f6fb0 45%, #6fa8d8 100%);
+  /* Same desktop wallpaper as os/Desktop (rules.md §5 owner override,
+     2026-08-21) — kept in sync manually since mobile/desktop are separate
+     CSS modules; background-size: cover keeps it responsive across
+     portrait/landscape and different phone aspect ratios. */
+  background-color: #2f6fb0;
+  background-image: url('../../assets/wallpaper/wallpaper.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
   overflow-y: auto;
 }
 

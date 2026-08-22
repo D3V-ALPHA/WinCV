@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>https://alidoesdevops.cloud/</loc>
+  </url>
+  <url>
+    <!-- Stable CV URL (SRS FR-33) — indexable independently of the OS shell. -->
+    <loc>https://alidoesdevops.cloud/cv/Muhammad_Ali_Ashraf_CV.pdf</loc>
+  </url>
+</urlset>

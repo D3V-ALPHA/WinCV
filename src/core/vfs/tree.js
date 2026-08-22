@@ -21,12 +21,16 @@
  * point at. Resolving a shortcut is the caller's job via resolveShortcut().
  */
 
-// Bundled as a real static asset (SRS FR-21) — `?url` gives us the built,
-// hashed URL Vite emits for it rather than treating this as raw source.
-import cvFileUrl from '../../assets/cv/Muhammad_Ali_Ashraf_CV.pdf?url'
-
+// Served straight out of public/ rather than imported as a `src/` module
+// asset: Vite content-hashes module assets (`?url` imports), which breaks
+// SRS FR-33's "stable, directly linkable public URL" the moment the CV's
+// content ever changes — and CLAUDE.md says the owner updates it
+// periodically. public/ files are copied through as-is, so this path
+// never changes across rebuilds or CV updates. (Resolved in Phase 11 —
+// see CLAUDE.md's Progress Log; this file used a `?url` import through
+// Phase 6-10.)
 export const CV_FILE_NAME = 'Muhammad_Ali_Ashraf_CV.pdf'
-export const CV_FILE_PATH = cvFileUrl
+export const CV_FILE_PATH = '/cv/Muhammad_Ali_Ashraf_CV.pdf'
 
 const tree = {
   id: 'computer',
@@ -83,10 +87,9 @@ const desktop = [
   {
     id: 'desktop-recycle-bin',
     name: 'Recycle Bin',
-    type: 'folder',
-    icon: 'recycle-bin-empty',
-    defaultAction: { type: 'openFolder' },
-    children: [],
+    type: 'shortcut',
+    icon: 'recycle-bin-full',
+    defaultAction: { type: 'openApp', appId: 'recycle-bin' },
   },
   {
     id: 'desktop-my-cv',

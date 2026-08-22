@@ -29,6 +29,11 @@
   filter: brightness(1.15);
 }
 
+.startIcon {
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
 .windowButtons {
   flex: 1;
   display: flex;

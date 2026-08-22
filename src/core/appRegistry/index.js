@@ -60,6 +60,15 @@ const definitions = [
     resizable: true,
     multiInstance: false,
   },
+  {
+    id: 'recycle-bin',
+    title: 'Recycle Bin',
+    icon: 'recycle-bin-full',
+    defaultSize: { width: 560, height: 420 },
+    minSize: { width: 400, height: 300 },
+    resizable: true,
+    multiInstance: false,
+  },
 ]
 
 const registry = new Map(

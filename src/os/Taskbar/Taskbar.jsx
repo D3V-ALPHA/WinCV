@@ -1,5 +1,5 @@
 import { useWindowStore } from '../../core/windowManager/index.js'
-import { Icon } from '../../assets/icons/Icon.jsx'
+import startIcon from '../../assets/icons/starticon.png'
 import { Clock } from './Clock.jsx'
 import { TASKBAR_HEIGHT } from '../constants.js'
 import styles from './Taskbar.module.css'
@@ -34,7 +34,7 @@ export function Taskbar({ startMenuOpen, onToggleStart }) {
         className={`${styles.startButton} ${startMenuOpen ? styles.pressed : ''}`}
         onClick={onToggleStart}
       >
-        <Icon name="start-orb" size={22} />
+        <img src={startIcon} alt="" width={22} height={22} className={styles.startIcon} />
         <span>Start</span>
       </button>
 

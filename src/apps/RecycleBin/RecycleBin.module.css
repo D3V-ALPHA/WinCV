@@ -1,0 +1,119 @@
+.recycleBin {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  font-size: 13px;
+  color: #1a1a1a;
+  position: relative;
+}
+
+.toolbar {
+  display: flex;
+  align-items: center;
+  padding: 6px 10px;
+  background: linear-gradient(180deg, #f4f8fb 0%, #e2eaf1 100%);
+  border-bottom: 1px solid #c7d2dc;
+  flex-shrink: 0;
+}
+
+.emptyButton {
+  padding: 4px 10px;
+  font-size: 12px;
+  background: linear-gradient(180deg, #fff 0%, #e4ecf3 100%);
+  border: 1px solid #a9bacb;
+  border-radius: 3px;
+  cursor: pointer;
+}
+
+.emptyButton:hover {
+  background: linear-gradient(180deg, #fff 0%, #cfe4fb 100%);
+}
+
+.list {
+  flex: 1;
+  overflow-y: auto;
+}
+
+.headerRow {
+  display: grid;
+  grid-template-columns: 220px 1fr;
+  padding: 6px 12px;
+  font-size: 11px;
+  font-weight: 600;
+  color: #5a6472;
+  border-bottom: 1px solid #e2e8ee;
+  position: sticky;
+  top: 0;
+  background: #fff;
+}
+
+.row {
+  display: grid;
+  grid-template-columns: 220px 1fr;
+  align-items: center;
+  padding: 6px 12px;
+  cursor: default;
+  user-select: none;
+}
+
+.row:hover {
+  background: #f0f6fc;
+}
+
+.rowSelected {
+  background: #cfe4fb;
+}
+
+.nameCell {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.reasonCell {
+  color: #5a6472;
+  font-size: 12px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.25);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.dialog {
+  background: #fff;
+  border: 1px solid #a9bacb;
+  border-radius: 4px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.3);
+  padding: 20px 24px;
+  max-width: 280px;
+  text-align: center;
+}
+
+.dialog p {
+  margin: 0 0 14px;
+  font-size: 13px;
+}
+
+.okButton {
+  padding: 4px 18px;
+  font-size: 12px;
+  background: linear-gradient(180deg, #fff 0%, #e4ecf3 100%);
+  border: 1px solid #a9bacb;
+  border-radius: 3px;
+  cursor: pointer;
+}
+
+.okButton:hover {
+  background: linear-gradient(180deg, #fff 0%, #cfe4fb 100%);
+}

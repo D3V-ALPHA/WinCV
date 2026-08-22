@@ -86,6 +86,18 @@ const GLYPHS = {
       <path d="M19 20 L21 36 M24 20 L24 36 M29 20 L27 36" stroke="#8a9198" strokeWidth="1.5" />
     </>
   ),
+  /* Same bin shape as 'recycle-bin-empty', with crumpled "rejected
+     applications" paper poking out the top (Phase 14, SRS §10 stretch). */
+  'recycle-bin-full': (
+    <>
+      <path d="M14 16 H34 L32 40 H16 Z" fill="#dfe3e7" stroke="#8a9198" strokeWidth="1.5" />
+      <rect x="11" y="11" width="26" height="5" rx="1" fill="#9aa5ad" />
+      <rect x="19" y="6" width="10" height="5" rx="1" fill="#9aa5ad" />
+      <path d="M19 22 L21 36 M24 22 L24 36 M29 22 L27 36" stroke="#8a9198" strokeWidth="1.5" />
+      <path d="M15 10 L21 4 L25 9 L20 13 Z" fill="#fdfaf1" stroke="#c9c2a8" strokeWidth="1" />
+      <path d="M22 9 L29 3 L34 8 L27 14 Z" fill="#f6f1e2" stroke="#c9c2a8" strokeWidth="1" />
+    </>
+  ),
   'start-orb': (
     <>
       <circle cx="24" cy="24" r="19" fill="#3f8f2f" stroke="#2c6a20" strokeWidth="2" />
