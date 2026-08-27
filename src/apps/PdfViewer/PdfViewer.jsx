@@ -11,8 +11,17 @@ import styles from './PdfViewer.module.css'
  * `payload.name` is the real file name from the VFS node (core/vfs/tree.js),
  * not derived from the built/hashed asset URL — keeps the toolbar label and
  * the downloaded file's name clean regardless of Vite's content hash.
+ *
+ * Mobile fallback: mobile Chrome/Safari reliably fail to render a PDF inside
+ * an `<iframe>` (shown as "This content is blocked. Contact the site owner
+ * to fix the issue.") even when it's same-origin and CSP-permitted — a
+ * long-standing browser limitation, not a header/CSP bug (confirmed against
+ * matching reports across Chrome's own support forum and other sites hitting
+ * the identical error). No iframe workaround fixes this reliably, so on
+ * mobile we skip the iframe and open the PDF in a new tab instead, which
+ * mobile browsers do render natively.
  */
-export function PdfViewer({ payload }) {
+export function PdfViewer({ payload, isMobile }) {
   const src = payload?.src
   const fileName = payload?.name ?? 'document.pdf'
 
@@ -32,7 +41,16 @@ export function PdfViewer({ payload }) {
           Download
         </a>
       </div>
-      <iframe className={styles.frame} src={src} title={fileName} />
+      {isMobile ? (
+        <div className={styles.mobileFallback}>
+          <p>Mobile browsers can&apos;t preview PDFs inline here.</p>
+          <a className={styles.openButton} href={src} target="_blank" rel="noopener noreferrer">
+            Open {fileName}
+          </a>
+        </div>
+      ) : (
+        <iframe className={styles.frame} src={src} title={fileName} />
+      )}
     </div>
   )
 }
